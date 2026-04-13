@@ -1,0 +1,3 @@
+com\medlab\gateway\filter\JwtAuthFilter.class
+com\medlab\gateway\ApiGatewayApplication.class
+com\medlab\gateway\config\SwaggerConfig.class
